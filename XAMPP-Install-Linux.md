@@ -6,7 +6,7 @@
 
 1. Download Link (Choose linux version):
   ```
-  https://www.apachefriends.org/pt_br/download.html
+  [https://www.apachefriends.org/pt_br/download.html](https://www.apachefriends.org/pt_br/download.html)
   ```
 2. Open terminal:
 
