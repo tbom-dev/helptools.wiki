@@ -4,9 +4,9 @@
 \# Download do xammp
 --------
 
-1. Download Link (Choose linux version):
+1. Download [Link](https://www.apachefriends.org/pt_br/download.html) (Choose linux version):
   ```
-  [https://www.apachefriends.org/pt_br/download.html](https://www.apachefriends.org/pt_br/download.html)
+  https://www.apachefriends.org/pt_br/download.html
   ```
 2. Open terminal:
 
