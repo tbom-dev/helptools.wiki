@@ -32,7 +32,7 @@
 --------
 
 1. Into in directory of settings linux:
-   ```
+  ```
    cd /usr/local/bin
   ```
 
