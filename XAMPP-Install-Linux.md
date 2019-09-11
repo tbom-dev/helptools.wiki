@@ -42,7 +42,7 @@
   ```
 
 3. Done, Now Check PHP version to confirm previous step:
-   ```
+  ```
    php -v
   ```
 4. The output should look like this:
