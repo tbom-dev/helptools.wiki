@@ -1,1 +1,1 @@
-&copy; [thiagobs](http://www.thiagobs.me)
+&copy; [thiagobs.me](http://www.thiagobs.me)
