@@ -6,3 +6,6 @@
 #### Unistall 
 `sudo apt-get remove your-aplication --auto-remove
 `
+
+#### ISO Mount
+`7z x your_iso.iso`
