@@ -9,3 +9,6 @@
 
 #### ISO Mount
 `7z x your_iso.iso`
+
+### Download file with Axel
+`axel -n 10 file_url`
