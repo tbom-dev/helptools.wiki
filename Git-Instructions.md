@@ -15,4 +15,4 @@ If you have files to ignore, follow the instructions in B) and then return
 \# **B)** If you have files to ignore:
 > * Access the website: _http://gitignore.io/_. Create your data for gitignore.
 > * Create your gitignore file now in the project directory. In Linux:
-> * `nano .gitignore` and copy the data into this file
+> > * `nano .gitignore` and copy the data into this file
