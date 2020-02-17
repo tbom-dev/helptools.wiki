@@ -8,6 +8,7 @@
 > 1. `git pull origin master --allow-unrelated-histories`
 > 1. `git status`
 If you have files to ignore, follow the instructions in B) and then return
+> 1. `git add .`
 > 1. `git commit -m "Commit Initial"`
 > 1. `git push origin master`
 
