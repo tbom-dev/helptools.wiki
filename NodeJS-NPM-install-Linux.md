@@ -4,10 +4,8 @@
 \# Download do nodejs
 --------
 
-1. Download Link (Choose linux version):
-  ```
-  https://nodejs.org/en/
-  ```
+1. Download Link (Choose linux version): [https://nodejs.org/en/](https://nodejs.org/en/)
+ 
 2. Open terminal:
 
 3. Go to the 'Downloads' directory:
