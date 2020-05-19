@@ -12,3 +12,7 @@
 
 ### Download file with Axel
 `axel -n 10 file_url`
+
+***
+> - Download file using SSH
+`scp username@example.com:/backup/file.zip /local/dir`
