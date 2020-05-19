@@ -16,3 +16,6 @@
 ***
 > - Download file using SSH
 `scp username@example.com:/backup/file.zip /local/dir`
+
+> - Upload file using SSH
+`scp file.zip username@example.com:/remote/dir`
