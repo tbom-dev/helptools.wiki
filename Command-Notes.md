@@ -13,6 +13,10 @@
 > `axel -n 10 file_url`
 
 ***
+* #### Zip a folder
+> `zip -r output_file.zip folder1`
+
+***
 * #### Download file using SSH
 > `scp username@example.com:/backup/file.zip /local/dir`
 
