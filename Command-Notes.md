@@ -1,5 +1,5 @@
 # Command Notes for various use
-### Linux
+### **1. Linux**
 #### Check your OS version
 `lsb_release -rs`
 
