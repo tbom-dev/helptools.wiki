@@ -25,5 +25,7 @@
 
 * #### How To Create Bootable USB Drive Using dd Command
 > `umount /dev/sdb*`
+
 > `mkfs.vfat /dev/sdb –I`
+
 > `sudo dd if=ubuntu-20.04.1-live-server-amd64.iso of=/dev/sda bs=1M status=progress`
