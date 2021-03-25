@@ -22,3 +22,8 @@
 
 * #### Upload file using SSH
 > `scp file.zip username@example.com:/remote/dir`
+
+* #### How To Create Bootable USB Drive Using dd Command
+> `umount /dev/sdb*`
+> `mkfs.vfat /dev/sdb –I`
+> `sudo dd if=ubuntu-20.04.1-live-server-amd64.iso of=/dev/sda bs=1M status=progress`
