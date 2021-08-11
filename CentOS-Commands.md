@@ -1,4 +1,4 @@
-### Set Fixed IP
+### \# Set Fixed IP
 1. Open the configuration file:
 > `vim /etc/sysconfig/network-scripts/ifcfg-enp0s3`
 
