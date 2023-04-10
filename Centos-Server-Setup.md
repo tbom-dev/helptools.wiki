@@ -66,3 +66,34 @@ ExecReload=/bin/kill -s HUP $MAINPID
 ExecStop=/bin/kill -s TERM $MAINPID
 [Install]
 WantedBy=multi-user.target`
+
+> `systemctl enable nginx.service`
+> `systemctl start nginx.service`
+> `systemctl status nginx.service`
+> `mkdir /etc/nginx/{conf.d,snippets,sites-available,sites-enabled}`
+
+> `chmod 640 /var/log/nginx/*`
+
+> `chown nginx:adm /var/log/nginx/access.log /var/log/nginx/error.log`
+
+> `vim /etc/logrotate.d/nginx`
+
+>  `/var/log/nginx/*.log {
+    daily
+    missingok
+    rotate 52
+    compress
+    delaycompress
+    notifempty
+    create 640 nginx adm
+    sharedscripts
+    postrotate
+        if [ -f /var/run/nginx.pid ]; then
+            kill -USR1 `cat /var/run/nginx.pid`
+        fi
+    endscript
+}`
+
+> `rm -rf nginx-1.22.1/ openssl-3.0.8/ pcre2-10.42/ zlib-1.2.13/`
+
+
