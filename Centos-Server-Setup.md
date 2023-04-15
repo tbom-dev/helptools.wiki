@@ -22,7 +22,7 @@
 
 > `tar xzvf zlib-1.2.13.tar.gz`
 
-> ẁget https://www.openssl.org/source/openssl-3.0.8.tar.gz`
+> `wget https://www.openssl.org/source/openssl-3.0.8.tar.gz`
 
 > `tar xzvf openssl-3.0.8.tar.gz`
 
