@@ -33,12 +33,6 @@
     && tar xzvf openssl-3.0.8.tar.gz
     ```
 
-    ```
-    wget -c https://github.com/leev/ngx_http_geoip2_module/archive/refs/tags/3.4.zip -O geoip2.zip \
-    && unzip geoip2.zip \
-    && rm -rf geoip2.zip
-    ```
-
 4. Download NGNIX:
     ```
     wget http://nginx.org/download/nginx-1.24.0.tar.gz \
@@ -86,7 +80,6 @@
     --with-http_addition_module \
     --with-http_xslt_module=dynamic \
     --with-http_image_filter_module=dynamic \
-    --with-http_geoip_module=dynamic \
     --with-http_sub_module \
     --with-http_dav_module \
     --with-http_flv_module \
@@ -116,7 +109,6 @@
     --with-stream_geoip_module=dynamic \
     --with-stream_ssl_preread_module \
     --with-zlib=../zlib-1.2.13 \
-    --add-module=../ngx_http_geoip2_module-3.4 \
     --with-debug
     ```
 
