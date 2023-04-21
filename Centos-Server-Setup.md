@@ -22,14 +22,14 @@
     wget https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.42/pcre2-10.42.tar.gz \
     && tar xzvf pcre2-10.42.tar.gz
     ```
+    ```
+    wget https://zlib.net/zlib-1.2.13.tar.gz \
+    && tar xzvf zlib-1.2.13.tar.gz
+    ```
 
-> `wget https://zlib.net/zlib-1.2.13.tar.gz`
-
-> `tar xzvf zlib-1.2.13.tar.gz`
-
-> `wget https://www.openssl.org/source/openssl-3.0.8.tar.gz`
-
-> `tar xzvf openssl-3.0.8.tar.gz`
+    ```
+    wget https://www.openssl.org/source/openssl-3.0.8.tar.gz \
+    && tar xzvf openssl-3.0.8.tar.gz
 
 4. Download NGNIX:
 > `wget http://nginx.org/download/nginx-1.22.1.tar.gz`
