@@ -32,8 +32,10 @@
     && tar xzvf openssl-3.0.8.tar.gz
 
 4. Download NGNIX:
-> `wget http://nginx.org/download/nginx-1.22.1.tar.gz`
-> `tar xzvf nginx-1.22.1.tar.gz`
+    ```
+    wget http://nginx.org/download/nginx-1.24.0.tar.gz \
+    && tar xzvf nginx-1.22.1.tar.gz
+    ```
 
 5. Remove files `tar.gz`:
 > `rm -rf *.tar.gz`
