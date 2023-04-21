@@ -34,7 +34,7 @@
 4. Download NGNIX:
     ```
     wget http://nginx.org/download/nginx-1.24.0.tar.gz \
-    && tar xzvf nginx-1.22.1.tar.gz
+    && tar xzvf nginx-1.24.0.tar.gz
     ```
 
 5. Remove files `tar.gz`:
