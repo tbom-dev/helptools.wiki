@@ -22,6 +22,7 @@
     wget https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.42/pcre2-10.42.tar.gz \
     && tar xzvf pcre2-10.42.tar.gz
     ```
+
     ```
     wget https://zlib.net/zlib-1.2.13.tar.gz \
     && tar xzvf zlib-1.2.13.tar.gz
@@ -30,6 +31,12 @@
     ```
     wget https://www.openssl.org/source/openssl-3.0.8.tar.gz \
     && tar xzvf openssl-3.0.8.tar.gz
+    ```
+
+    ```
+    wget -c https://github.com/leev/ngx_http_geoip2_module/archive/refs/tags/3.4.zip -O geoip2.zip
+    && unzip geoip2.zip
+    ```
 
 4. Download NGNIX:
     ```
