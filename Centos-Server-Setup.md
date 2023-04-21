@@ -106,7 +106,6 @@
     --with-stream=dynamic \
     --with-stream_ssl_module \
     --with-stream_realip_module \
-    --with-stream_geoip_module=dynamic \
     --with-stream_ssl_preread_module \
     --with-zlib=../zlib-1.2.13 \
     --with-debug
