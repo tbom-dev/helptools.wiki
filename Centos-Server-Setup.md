@@ -111,64 +111,104 @@
     --with-debug
     ```
 
-> `make`
-> `make install`
+    ```
+    make
+    ```
+    ```
+    make install
+    ```
 
 8. Setup NGINX environmnent:
-> `ln -s /usr/lib64/nginx/modules /etc/nginx/modules`
+    ```
+    ln -s /usr/lib64/nginx/modules /etc/nginx/modules
+    ```
 
-> `useradd --system --home /var/cache/nginx --shell /sbin/nologin --comment "nginx user" --user-group nginx`
+    ```
+    useradd --system --home /var/cache/nginx --shell /sbin/nologin --comment "nginx user" --user-group nginx
+    ```
 
-> `mkdir -p /var/cache/nginx/client_temp /var/cache/nginx/fastcgi_temp /var/cache/nginx/proxy_temp /var/cache/nginx/scgi_temp /var/cache/nginx/uwsgi_temp`
+    ```
+    mkdir -p /var/cache/nginx/client_temp /var/cache/nginx/fastcgi_temp /var/cache/nginx/proxy_temp /var/cache/nginx/scgi_temp /var/cache/nginx/uwsgi_temp
+    ```
 
-> `chmod 700 /var/cache/nginx/*`
+    ```
+    chmod 700 /var/cache/nginx/*
+    ```
 
-> `chown nginx:root /var/cache/nginx/*`
+    ```
+    chown nginx:root /var/cache/nginx/*
+    ```
 
-> `vim /etc/systemd/system/nginx.service`
+    ```
+    vi /etc/systemd/system/nginx.service
+    ```
 
-> `[Unit]
-Description=nginx - high performance web server
-Documentation=https://nginx.org/en/docs/
-After=network-online.target remote-fs.target nss-lookup.target
-Wants=network-online.target
-[Service]
-Type=forking
-PIDFile=/var/run/nginx.pid
-ExecStartPre=/usr/sbin/nginx -t -c /etc/nginx/nginx.conf
-ExecStart=/usr/sbin/nginx -c /etc/nginx/nginx.conf
-ExecReload=/bin/kill -s HUP $MAINPID
-ExecStop=/bin/kill -s TERM $MAINPID
-[Install]
-WantedBy=multi-user.target`
+    ```
+    [Unit]
+    Description=nginx - high performance web server
+    Documentation=https://nginx.org/en/docs/
+    After=network-online.target remote-fs.target nss-lookup.target
+    Wants=network-online.target
+    
+    [Service]
+    Type=forking
+    PIDFile=/var/run/nginx.pid
+    ExecStartPre=/usr/sbin/nginx -t -c /etc/nginx/nginx.conf
+    ExecStart=/usr/sbin/nginx -c /etc/nginx/nginx.conf
+    ExecReload=/bin/kill -s HUP $MAINPID
+    ExecStop=/bin/kill -s TERM $MAINPID
+    
+    [Install]
+    WantedBy=multi-user.target
+    ```
 
-> `systemctl enable nginx.service`
-> `systemctl start nginx.service`
-> `systemctl status nginx.service`
-> `mkdir /etc/nginx/{conf.d,snippets,sites-available,sites-enabled}`
+    ```
+    systemctl enable nginx.service
+    ```
 
-> `chmod 640 /var/log/nginx/*`
+    ```
+    systemctl start nginx.service
+    ```
+    ```
+    systemctl status nginx.service
+    ```
 
-> `chown nginx:adm /var/log/nginx/access.log /var/log/nginx/error.log`
+    ```
+    mkdir /etc/nginx/{conf.d,snippets,sites-available,sites-enabled}
+    ```
 
-> `vim /etc/logrotate.d/nginx`
+    ```
+    chmod 640 /var/log/nginx/*
+    ```
 
->  `/var/log/nginx/*.log {
-    daily
-    missingok
-    rotate 52
-    compress
-    delaycompress
-    notifempty
-    create 640 nginx adm
-    sharedscripts
-    postrotate
+    ```
+    chown nginx:adm /var/log/nginx/access.log /var/log/nginx/error.log
+    ```
+
+    ```
+    vi /etc/logrotate.d/nginx
+    ```
+
+    ```
+    /var/log/nginx/*.log {
+        daily
+        missingok
+        rotate 52
+        compress
+        delaycompress
+        notifempty
+        create 640 nginx adm
+        sharedscripts
+        postrotate
         if [ -f /var/run/nginx.pid ]; then
             kill -USR1 `cat /var/run/nginx.pid`
         fi
-    endscript
-}`
+        endscript
+   }
+```
 
-> `rm -rf nginx-1.22.1/ openssl-3.0.8/ pcre2-10.42/ zlib-1.2.13/`
+    ```
+    rm -rf nginx-1.24.0/ openssl-3.0.8/ pcre2-10.42/ zlib-1.2.13/
+    ```
 
 
