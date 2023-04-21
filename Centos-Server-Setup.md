@@ -35,7 +35,8 @@
 
     ```
     wget -c https://github.com/leev/ngx_http_geoip2_module/archive/refs/tags/3.4.zip -O geoip2.zip \
-    && unzip geoip2.zip
+    && unzip geoip2.zip \
+    && rm geoip2.zip
     ```
 
 4. Download NGNIX:
