@@ -241,7 +241,29 @@
     dnf install -y php-{opcache,common,pear,cgi,curl,mbstring,gd,mysqlnd,gettext,bcmath,json,xml,fpm,intl,zip,imap,mcrypt,cli,mysql,ldap,fileinfo,pdo}
     ```
 
-4. Install PHP
+6. Setup `php-fpm`: `vi /etc/php-fpm.d/www.conf`
+    ```
+    user = nginx
+    group = nginx
+    ;listen = 127.0.0.1:9000
+    ;listen = /var/run/php-fpm.sock
+    listen.owner = nginx
+    listen.group = nginx
+    listen.mode = 0660
+    ```
+    ```
+    systemctl start php-fpm
+    ```
+
+    ```
+    systemctl enable php-fpm
+    ```
+
+    ```
+    systemctl status php-fpm
+    ```
+
+7. Install PHP
     ```
     dnf update \
     && dnf install php
