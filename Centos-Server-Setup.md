@@ -212,3 +212,37 @@
     ```
 
 
+### \# Install PHP
+1. Install the EPEL repository
+    ```
+    dnf install https://dl.fedoraproject.org/pub/epel/epel-release-latest-9.noarch.rpm \
+    dnf -y install https://rpms.remirepo.net/enterprise/remi-release-9.rpm
+    ```
+
+2. Install yum utilities
+    ```
+    dnf -y install yum-utils
+    ```
+
+3. Enable php 8.2 Remi repository.
+    ```
+    dnf module reset php \
+    && dnf module install php:remi-8.2
+    ```
+
+4. Install PHP
+    ```
+    dnf update \
+    && dnf install php
+    ```
+    
+5. Install modules:
+    ```
+    dnf install -y php-{opcache,common,pear,cgi,curl,mbstring,gd,mysqlnd,gettext,bcmath,json,xml,fpm,intl,zip,imap,mcrypt,cli,mysql,ldap,fileinfo,pdo}
+    ```
+
+4. Install PHP
+    ```
+    dnf update \
+    && dnf install php
+    ```
