@@ -204,8 +204,8 @@
             kill -USR1 `cat /var/run/nginx.pid`
         fi
         endscript
-   }
-```
+    }
+    ```
 
     ```
     rm -rf nginx-1.24.0/ openssl-3.0.8/ pcre2-10.42/ zlib-1.2.13/
@@ -216,7 +216,7 @@
 1. Install the EPEL repository
     ```
     dnf install https://dl.fedoraproject.org/pub/epel/epel-release-latest-9.noarch.rpm \
-    dnf -y install https://rpms.remirepo.net/enterprise/remi-release-9.rpm
+    && dnf -y install https://rpms.remirepo.net/enterprise/remi-release-9.rpm
     ```
 
 2. Install yum utilities
@@ -263,8 +263,7 @@
     systemctl status php-fpm
     ```
 
-7. Install PHP
+7. Restart the Nginx and PHP-FPM.
     ```
-    dnf update \
-    && dnf install php
+    systemctl restart nginx php-fpm
     ```
