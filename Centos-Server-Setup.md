@@ -19,24 +19,24 @@
 
 3. Download packges:
     ```
-    wget https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.42/pcre2-10.42.tar.gz \
-    && tar xzvf pcre2-10.42.tar.gz
+    wget https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.43/pcre2-10.43.tar.gz \
+    && tar xzvf pcre2-10.43.tar.gz
     ```
 
     ```
-    wget https://zlib.net/zlib-1.2.13.tar.gz \
-    && tar xzvf zlib-1.2.13.tar.gz
+    wget https://zlib.net/zlib-1.3.1.tar.gz \
+    && tar xzvf zlib-1.3.1.tar.gz
     ```
 
     ```
-    wget https://www.openssl.org/source/openssl-3.0.8.tar.gz \
-    && tar xzvf openssl-3.0.8.tar.gz
+    wget https://www.openssl.org/source/openssl-3.0.13.tar.gz \
+    && tar xzvf openssl-3.0.13.tar.gz
     ```
 
 4. Download NGNIX:
     ```
-    wget http://nginx.org/download/nginx-1.24.0.tar.gz \
-    && tar xzvf nginx-1.24.0.tar.gz
+    wget http://nginx.org/download/nginx-1.25.4.tar.gz \
+    && tar xzvf nginx-1.25.4.tar.gz
     ```
 
 5. Remove files `tar.gz`:
@@ -46,7 +46,7 @@
 
 6. Setup NGINX:
     ```
-    cd nginx-1.24.0 \
+    cd nginx-1.25.4 \
     && cp man/nginx.8 /usr/share/man/man8/ \
     && gzip /usr/share/man/man8/nginx.8
     ```
@@ -55,7 +55,7 @@
     ```
     ./configure \
     --build=CentOS \
-    --builddir=nginx-1.24.0 \
+    --builddir=nginx-1.25.4 \
     --prefix=/usr/local/nginx \
     --sbin-path=/usr/sbin/nginx \
     --conf-path=/etc/nginx/nginx.conf \
@@ -95,11 +95,11 @@
     --with-http_perl_module=dynamic \
     --with-mail=dynamic \
     --with-mail_ssl_module \
-    --with-openssl=../openssl-3.0.8 \
+    --with-openssl=../openssl-3.0.13 \
     --with-openssl-opt=no-nextprotoneg \
     --with-perl=/usr/bin/perl \
     --with-perl_modules_path=/usr/lib64/perl5 \
-    --with-pcre=../pcre2-10.42 \
+    --with-pcre=../pcre2-10.43 \
     --with-pcre-jit \
     --with-poll_module \
     --with-select_module \
@@ -107,7 +107,7 @@
     --with-stream_ssl_module \
     --with-stream_realip_module \
     --with-stream_ssl_preread_module \
-    --with-zlib=../zlib-1.2.13 \
+    --with-zlib=../zlib-1.3.1 \
     --with-debug
     ```
 
@@ -208,7 +208,7 @@
     ```
 
     ```
-    rm -rf nginx-1.24.0/ openssl-3.0.8/ pcre2-10.42/ zlib-1.2.13/
+    rm -rf nginx-1.25.4/ openssl-3.0.13/ pcre2-10.43/ zlib-1.3.1/
     ```
 
 
