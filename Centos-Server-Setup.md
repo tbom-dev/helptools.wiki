@@ -213,35 +213,38 @@
 
 
 ### \# Install PHP
-1. Install the EPEL repository
+1. Enable Remi’s and EPEL repositories
     ```
-    dnf install https://dl.fedoraproject.org/pub/epel/epel-release-latest-9.noarch.rpm \
-    && dnf -y install https://rpms.remirepo.net/enterprise/remi-release-9.rpm
-    ```
-
-2. Install yum utilities
-    ```
-    dnf -y install yum-utils
+    dnf -y install http://rpms.remirepo.net/enterprise/remi-release-9.rpm \
+    && dnf -y install https://dl.fedoraproject.org/pub/epel/epel-release-latest-9.noarch.rpm
     ```
 
-3. Enable php 8.2 Remi repository.
+2. Update dnf cache
     ```
-    dnf module reset php \
-    && dnf module install php:remi-8.2
+    dnf makecache -y
     ```
 
-4. Install PHP
+3. List configured repositories on the system.
     ```
-    dnf update \
-    && dnf install php
+    dnf repolist
+    ```
+
+4. Reset default PHP module on the system.
+    ```
+    dnf module reset php -y
+    ```
+
+5. Install PHP 8.3
+    ```
+    dnf module -y install php:remi-8.3
     ```
     
-5. Install modules:
+6. Install modules:
     ```
     dnf install -y php-{opcache,common,pear,cgi,curl,mbstring,gd,mysqlnd,gettext,bcmath,json,xml,fpm,intl,zip,imap,mcrypt,cli,mysql,ldap,fileinfo,pdo}
     ```
 
-6. Setup `php-fpm`: `vi /etc/php-fpm.d/www.conf`
+7. Setup `php-fpm`: `vi /etc/php-fpm.d/www.conf`
     ```
     user = nginx
     group = nginx
@@ -263,7 +266,7 @@
     systemctl status php-fpm
     ```
 
-7. Restart the Nginx and PHP-FPM.
+8. Restart the Nginx and PHP-FPM.
     ```
     systemctl restart nginx php-fpm
     ```
