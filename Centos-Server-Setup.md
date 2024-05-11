@@ -249,7 +249,7 @@
     user = nginx
     group = nginx
     ;listen = 127.0.0.1:9000
-    ;listen = /var/run/php-fpm.sock
+    listen = /var/run/php-fpm.sock
     listen.owner = nginx
     listen.group = nginx
     listen.mode = 0660
