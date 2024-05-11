@@ -289,7 +289,29 @@
         sudo firewall-cmd --permanent --list-all
         
 
-3.1 check which services are already enabled
-        ```
-        sudo firewall-cmd --permanent --list-all
-        ```
+    3.2 Enable `http`
+
+        sudo firewall-cmd --permanent --add-service=http
+
+    3.3 Enable `https`
+
+        sudo firewall-cmd --permanent --add-service=https
+
+    3.4 Reload
+
+        sudo firewall-cmd --reload
+
+4. Obtaining a Certificate
+    ```
+    sudo certbot --nginx -d your_domain -d www.your_domain
+    ```
+
+5. Domain informations
+    ```
+    sudo certbot --nginx
+    ```
+
+5. Domain informations
+    ```
+    sudo certbot --nginx
+    ```
