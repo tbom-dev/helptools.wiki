@@ -311,7 +311,12 @@
     sudo certbot --nginx
     ```
 
-5. Domain informations
-    ```
-    sudo certbot --nginx
-    ```
+5. Setting Up Auto-Renewal
+    
+    5.1 Edit the crontab to create a new job that will run the renewal twice per day
+
+        sudo crontab -e
+
+    5.2 Add script
+
+        0 0,12 * * * python -c 'import random; import time; time.sleep(random.random() * 3600)' && certbot renew --quiet
