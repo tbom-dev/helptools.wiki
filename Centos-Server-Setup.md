@@ -266,57 +266,69 @@
     systemctl status php-fpm
     ```
 
-8. Restart the Nginx and PHP-FPM.
+8. Restart the Nginx and PHP-FPM:
     ```
     systemctl restart nginx php-fpm
     ```
 
 ### \# Secure Nginx with [Let's Encrypt (SSL)](https://letsencrypt.org/)
-1. Add EPEL repository
+1. Add EPEL repository:
     ```
     dnf install epel-release -y
     ```
 
-2. Install all of the required packages
+2. Install all of the required packages:
     ```
     dnf install certbot python3-certbot-nginx
     ```
 
-3. Updating the Firewall Rules
+3. Updating the Firewall Rules:
 
-   3.1 check which services are already enabled
+   3.1 check which services are already enabled:
 
         sudo firewall-cmd --permanent --list-all
         
 
-    3.2 Enable `http`
+    3.2 Enable `http`:
 
         sudo firewall-cmd --permanent --add-service=http
 
-    3.3 Enable `https`
+    3.3 Enable `https`:
 
         sudo firewall-cmd --permanent --add-service=https
 
-    3.4 Reload
+    3.4 Reload:
 
         sudo firewall-cmd --reload
 
-4. Obtaining a Certificate
+4. Obtaining a Certificate:
     ```
     sudo certbot --nginx -d your_domain -d www.your_domain
     ```
 
-5. Domain informations
+5. Domain informations:
     ```
     sudo certbot --nginx
     ```
 
-6. Setting Up Auto-Renewal
+6. Setting Up Auto-Renewal:
     
-    6.1 Edit the crontab to create a new job that will run the renewal twice per day
+    6.1 Edit the crontab to create a new job that will run the renewal twice per day:
 
         sudo crontab -e
 
-    6.2 Add script
+    6.2 Add script:
 
         0 0,12 * * * python -c 'import random; import time; time.sleep(random.random() * 3600)' && certbot renew --quiet
+
+
+### \# Create Let's Encrypt Wildcard Certificates
+1. Install `host` command:
+    ```
+    dnf install bind-utils
+    ```
+
+2. Test that wildcard DNS is working as intended:
+    ```
+    host one.example.com
+    ```
