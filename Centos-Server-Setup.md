@@ -286,9 +286,8 @@
 
    3.1 check which services are already enabled
 
-        `
         sudo firewall-cmd --permanent --list-all
-        `
+        
 
 3.1 check which services are already enabled
         ```
