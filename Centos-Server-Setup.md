@@ -270,3 +270,25 @@
     ```
     systemctl restart nginx php-fpm
     ```
+
+### \# Secure Nginx with [Let's Encrypt (SSL)](https://letsencrypt.org/)
+1. Add EPEL repository
+    ```
+    dnf install epel-release -y
+    ```
+
+2. Install all of the required packages
+    ```
+    dnf install certbot python3-certbot-nginx
+    ```
+
+3. Updating the Firewall Rules
+   3.1 check which services are already enabled
+        ```
+        sudo firewall-cmd --permanent --list-all
+        ```
+
+3.1 check which services are already enabled
+        ```
+        sudo firewall-cmd --permanent --list-all
+        ```
