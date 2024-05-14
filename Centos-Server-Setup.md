@@ -35,8 +35,8 @@
 
 4. Download NGNIX:
     ```
-    wget http://nginx.org/download/nginx-1.25.4.tar.gz \
-    && tar xzvf nginx-1.25.4.tar.gz
+    wget http://nginx.org/download/nginx-1.26.0.tar.gz \
+    && tar xzvf nginx-1.26.0.tar.gz
     ```
 
 5. Remove files `tar.gz`:
@@ -46,7 +46,7 @@
 
 6. Setup NGINX:
     ```
-    cd nginx-1.25.4 \
+    cd nginx-1.26.0 \
     && cp man/nginx.8 /usr/share/man/man8/ \
     && gzip /usr/share/man/man8/nginx.8
     ```
@@ -55,7 +55,7 @@
     ```
     ./configure \
     --build=CentOS \
-    --builddir=nginx-1.25.4 \
+    --builddir=nginx-1.26.0 \
     --prefix=/usr/local/nginx \
     --sbin-path=/usr/sbin/nginx \
     --conf-path=/etc/nginx/nginx.conf \
@@ -208,7 +208,7 @@
     ```
 
     ```
-    rm -rf nginx-1.25.4/ openssl-3.0.13/ pcre2-10.43/ zlib-1.3.1/
+    rm -rf nginx-1.26.0/ openssl-3.0.13/ pcre2-10.43/ zlib-1.3.1/
     ```
 
 
