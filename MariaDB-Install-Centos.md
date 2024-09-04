@@ -19,12 +19,18 @@ gpgkey = https://mirrors.gigenet.com/mariadb/yum/RPM-GPG-KEY-MariaDB
 gpgcheck = 1
 ```
 
-3. Run install:
+3. Update:
+```
+dnf install update
+```
+
+
+4. Run install:
 ```
 dnf install MariaDB-server MariaDB-client
 ```
 
-4. Run security: https://mariadb.com/kb/en/mariadb-secure-installation/
+5. Run security: https://mariadb.com/kb/en/mariadb-secure-installation/
 ```
 mariadb-secure-installation
 ```
