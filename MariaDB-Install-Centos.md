@@ -30,7 +30,24 @@ dnf install update
 dnf install MariaDB-server MariaDB-client
 ```
 
-5. Run security: https://mariadb.com/kb/en/mariadb-secure-installation/
+5. Start/Enable/Status:
+```
+systemctl start mariadb
+```
+
+```
+systemctl enable mariadb
+```
+
+```
+systemctl status mariadb
+```
+
+6. Check:
+```
+mariadb -V
+
+7. Run security: https://mariadb.com/kb/en/mariadb-secure-installation/
 ```
 mariadb-secure-installation
 ```
