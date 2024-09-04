@@ -46,6 +46,7 @@ systemctl status mariadb
 6. Check:
 ```
 mariadb -V
+```
 
 7. Run security: https://mariadb.com/kb/en/mariadb-secure-installation/
 ```
