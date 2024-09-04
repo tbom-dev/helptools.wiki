@@ -1,6 +1,6 @@
 ### \# Setup Repo: https://mariadb.org/download/?t=repo-config&d=CentOS+Stream&v=11+Rolling&r_m=gigenet
 1. Create file:
-> vi /etc/yum.repos.d/MariaDB.repo
+`vi /etc/yum.repos.d/MariaDB.repo`
 
 2. Insert data:
 ```
@@ -17,7 +17,7 @@ gpgcheck = 1
 ```
 
 3. Run install:
-> dnf install MariaDB-server MariaDB-client
+`dnf install MariaDB-server MariaDB-client`
 
 4. Run security: https://mariadb.com/kb/en/mariadb-secure-installation/
-> mariadb-secure-installation
+`mariadb-secure-installation`
