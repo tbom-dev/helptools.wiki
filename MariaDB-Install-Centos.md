@@ -21,7 +21,7 @@ gpgcheck = 1
 
 3. Update:
 ```
-dnf install update
+dnf update
 ```
 
 
