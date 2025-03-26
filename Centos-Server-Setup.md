@@ -19,8 +19,8 @@
 
 3. Download packges:
     ```
-    wget https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.43/pcre2-10.43.tar.gz \
-    && tar xzvf pcre2-10.43.tar.gz
+    wget https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.45/pcre2-10.45.tar.gz \
+    && tar xzvf pcre2-10.45.tar.gz
     ```
 
     ```
@@ -29,14 +29,14 @@
     ```
 
     ```
-    wget https://www.openssl.org/source/openssl-3.0.13.tar.gz \
-    && tar xzvf openssl-3.0.13.tar.gz
+    wget https://github.com/openssl/openssl/releases/download/openssl-3.4.1/openssl-3.4.1.tar.gz \
+    && tar xzvf openssl-3.4.1.tar.gz
     ```
 
 4. Download NGNIX:
     ```
-    wget http://nginx.org/download/nginx-1.26.0.tar.gz \
-    && tar xzvf nginx-1.26.0.tar.gz
+    wget http://nginx.org/download/nginx-1.26.3.tar.gz \
+    && tar xzvf nginx-1.26.3.tar.gz
     ```
 
 5. Remove files `tar.gz`:
@@ -46,7 +46,7 @@
 
 6. Setup NGINX:
     ```
-    cd nginx-1.26.0 \
+    cd nginx-1.26.3 \
     && cp man/nginx.8 /usr/share/man/man8/ \
     && gzip /usr/share/man/man8/nginx.8
     ```
@@ -55,7 +55,7 @@
     ```
     ./configure \
     --build=CentOS \
-    --builddir=nginx-1.26.0 \
+    --builddir=nginx-1.26.3 \
     --prefix=/usr/local/nginx \
     --sbin-path=/usr/sbin/nginx \
     --conf-path=/etc/nginx/nginx.conf \
@@ -95,11 +95,11 @@
     --with-http_perl_module=dynamic \
     --with-mail=dynamic \
     --with-mail_ssl_module \
-    --with-openssl=../openssl-3.0.13 \
+    --with-openssl=../openssl-3.4.1 \
     --with-openssl-opt=no-nextprotoneg \
     --with-perl=/usr/bin/perl \
     --with-perl_modules_path=/usr/lib64/perl5 \
-    --with-pcre=../pcre2-10.43 \
+    --with-pcre=../pcre2-10.45 \
     --with-pcre-jit \
     --with-poll_module \
     --with-select_module \
@@ -208,7 +208,7 @@
     ```
 
     ```
-    rm -rf nginx-1.26.0/ openssl-3.0.13/ pcre2-10.43/ zlib-1.3.1/
+    rm -rf nginx-1.26.3/ openssl-3.4.1/ pcre2-10.45/ zlib-1.3.1/
     ```
 
 
@@ -234,9 +234,9 @@
     dnf module reset php -y
     ```
 
-5. Install PHP 8.3
+5. Install PHP 8.4
     ```
-    dnf module -y install php:remi-8.3
+    dnf module -y install php:remi-8.4
     ```
     
 6. Install modules:
