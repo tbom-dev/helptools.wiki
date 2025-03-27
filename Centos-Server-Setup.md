@@ -272,7 +272,7 @@
     systemctl restart nginx php-fpm
     ```
 
-9. Install [composser](https://getcomposer.org/download/)
+9. Install [composer](https://getcomposer.org/download/)
     
 
 ### \# Secure Nginx with [Let's Encrypt (SSL)](https://letsencrypt.org/)
