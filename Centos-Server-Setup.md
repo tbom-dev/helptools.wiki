@@ -272,6 +272,9 @@
     systemctl restart nginx php-fpm
     ```
 
+9. Install [composser](https://getcomposer.org/download/)
+    
+
 ### \# Secure Nginx with [Let's Encrypt (SSL)](https://letsencrypt.org/)
 1. Add EPEL repository:
     ```
