@@ -6,6 +6,41 @@
 1. Instructions:
 > https://www.digitalocean.com/community/tutorials/how-to-install-git-on-centos-8
 
+2. Installing Git from Source:
+    ```
+    sudo dnf update -y
+    ```
+    ```
+    sudo dnf install gettext-devel openssl-devel perl-CPAN perl-devel zlib-devel gcc autoconf -y
+    ```
+    ```
+    mkdir tmp
+    cd /tmp
+    ```
+    ```
+    sudo dnf install wget -y
+    sudo dnf install libcurl-devel
+    sudo dnf install rust cargo
+    sudo dnf install expat-devel
+    sudo dnf install openssl-devel zlib-devel gettext-devel perl-ExtUtils-MakeMaker
+    sudo dnf install dh-autoreconf openssl-devel expat-devel gettext-devel zlib-devel
+    ```
+    ```
+    sudo wget https://mirrors.edge.kernel.org/pub/software/scm/git/git-2.56.0.tar.gz
+    sudo tar -xzf git-2.56.0.tar.gz
+    cd git-2.56.0
+    ```
+    ```
+    make prefix=/usr/local all
+    sudo make prefix=/usr/local install
+    ```
+    ```
+    git --version
+    cd ../../
+    rm -rf tmp/
+    ```
+
+
 ### \# NGINX
 1. Install packges:
     ```
