@@ -285,7 +285,8 @@
     group = nginx
     ;listen = 127.0.0.1:9000
     ;listen = /var/run/php-fpm.sock
-    listen = /run/php-fpm.sock
+    ;listen = /run/php-fpm.sock
+    listen = /run/php-fpm/www.sock
     listen.owner = nginx
     listen.group = nginx
     listen.mode = 0660
